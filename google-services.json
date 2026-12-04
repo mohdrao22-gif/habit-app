@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "666925671078",
+    "project_id": "habit-app-1c05b",
+    "storage_bucket": "habit-app-1c05b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666925671078:android:79bc30ae40fe220cd34a67",
+        "android_client_info": {
+          "package_name": "com.mohdrao.habitapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbNlJCEc1tMVTzU9Sz4xBFo6a7YBv-d6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ]
+}
